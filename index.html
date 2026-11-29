@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#090b12" />
+    <meta name="description" content="Marco Milad — Frontend Developer. Connect, explore my work, and save my contact." />
+    <meta property="og:title" content="Marco Milad — Frontend Developer" />
+    <meta property="og:description" content="Building digital experiences with creativity and code." />
+    <meta property="og:type" content="website" />
+    <title>Marco Milad — Frontend Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/public/images/favicon.svg" />
+    <link rel="preload" href="/public/images/marco-character.png" as="image" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="intro" id="intro" aria-label="Welcome">
+      <div class="intro-grid" aria-hidden="true"></div>
+      <div class="intro-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="intro-copy"><span class="eyebrow">DIGITAL IDENTITY · 01</span><div class="intro-mark">M<span>.</span></div><p>MARCO MILAD</p><span class="intro-role">FRONTEND DEVELOPER</span></div>
+      <button class="skip-intro" id="skip-intro" type="button">Skip intro <span>↗</span></button>
+      <div class="intro-progress" aria-hidden="true"><span></span></div>
+    </div>
+
+    <div class="site-shell" id="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="Marco Milad home"><span class="brand-mark">M<span>.</span></span><span class="brand-name">MARCO<br /><small>MILAD</small></span></a>
+        <nav class="desktop-nav" aria-label="Main navigation"><a href="#about">About</a><a href="#connect">Connect</a><a href="#work">Work</a></nav>
+        <a class="nav-contact" href="#contact">Let’s talk <span>↗</span></a>
+      </header>
+
+      <main>
+        <section class="hero section-wrap" id="home">
+          <div class="hero-copy">
+            <div class="availability"><span class="status-dot"></span> OPEN TO CONNECTIONS</div>
+            <p class="eyebrow hero-kicker">FRONTEND DEVELOPER <span>—</span> EGYPT</p>
+            <h1>MARCO<br /><span>MILAD<span class="period">.</span></span></h1>
+            <p class="hero-line">Building digital experiences<br />with <em>creativity</em> and code.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span>↘</span></a><a class="button button-quiet" href="#contact">Contact me <span>↗</span></a></div>
+            <a class="save-contact" href="#" id="save-contact"><span class="save-icon">＋</span> Save my contact <span class="save-arrow">↓</span></a>
+          </div>
+          <div class="hero-visual" id="hero-visual">
+            <div class="visual-ring ring-one"></div><div class="visual-ring ring-two"></div>
+            <div class="image-frame"><img src="/public/images/marco-character.png" alt="Marco Milad character artwork placeholder" fetchpriority="high" /><div class="image-overlay"></div><span class="image-tag">MM / 01</span></div>
+            <div class="visual-caption"><span>PERSONAL IDENTITY</span><span>CAIRO · 30°02′N</span></div>
+            <div class="floating-chip chip-top"><span class="chip-pulse"></span> AVAILABLE TO CONNECT</div>
+            <div class="floating-chip chip-bottom"><span class="chip-icon">{ }</span> DESIGN <i>×</i> CODE</div>
+          </div>
+          <a class="scroll-cue" href="#about"><span class="scroll-line"></span> SCROLL TO EXPLORE</a>
+          <div class="hero-index" aria-hidden="true">MM<span>—</span>001</div>
+        </section>
+
+        <section class="about section-wrap section-pad" id="about">
+          <div class="section-label"><span>01 / ABOUT</span><span class="label-line"></span></div>
+          <div class="about-grid"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Curious by nature.<br /><span>Creative by code.</span></h2></div><div class="about-detail"><p>I’m Marco Milad, a Frontend Developer passionate about building modern, responsive, and visually engaging web experiences.</p><div class="tech-list" aria-label="Technologies"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="about-note"><span class="note-star">✳</span><span>Thoughtful interfaces.<br />Made to feel as good as they function.</span></div></div></div>
+          <div class="about-decoration" aria-hidden="true">M<span>.</span></div>
+        </section>
+
+        <section class="connect section-wrap section-pad" id="connect">
+          <div class="section-label"><span>02 / FIND ME</span><span class="label-line"></span></div>
+          <div class="section-heading"><div><p class="eyebrow">AROUND THE INTERNET</p><h2>Let’s get<br /><span>connected.</span></h2></div><p class="section-aside">A few places to follow along<br />and say hello.</p></div>
+          <div class="social-grid" id="social-grid"></div>
+        </section>
+
+        <section class="work section-wrap section-pad" id="work">
+          <div class="section-label"><span>03 / SELECTED WORK</span><span class="label-line"></span></div>
+          <div class="section-heading work-heading"><div><p class="eyebrow">THE DIGITAL SIDE OF ME</p><h2>Made with<br /><span>intention.</span></h2></div><p class="section-aside">A home for ideas, experiments,<br />and things I’ve built.</p></div>
+          <a class="project-card" id="portfolio-card" target="_blank" rel="noopener noreferrer">
+            <div class="project-art" aria-hidden="true"><div class="project-window"><div class="window-bar"><span></span><span></span><span></span><i>marco / portfolio</i></div><div class="window-content"><span class="window-kicker">SELECTED WORK · 2025</span><strong>Digital<br />experiences<span>.</span></strong><div class="window-footer"><span>DESIGN / DEVELOPMENT</span><span>01 — MM</span></div></div></div><div class="project-orb"></div></div>
+            <div class="project-meta"><div><span class="project-number">01 — PERSONAL WEBSITE</span><h3>My Portfolio</h3><div class="tech-list small"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><span class="project-link">Visit website <b>↗</b></span></div>
+          </a>
+          <a class="portfolio-cta" id="portfolio-link" target="_blank" rel="noopener noreferrer">Explore full portfolio <span>↗</span></a>
+        </section>
+
+        <section class="contact section-wrap section-pad" id="contact">
+          <div class="section-label"><span>04 / SAY HELLO</span><span class="label-line"></span></div>
+          <div class="contact-grid"><div><p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2>Let’s make<br />it <span>happen.</span></h2><p class="contact-note">For a chat, a collaboration, or just to say hello.</p></div><div class="contact-actions" id="contact-actions"></div></div>
+          <div class="contact-bottom"><span>MARCO MILAD · FRONTEND DEVELOPER</span><span>CAIRO, EGYPT <i>✳</i></span></div>
+        </section>
+      </main>
+
+      <footer class="footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">M<span>.</span></span><span class="brand-name">MARCO<br /><small>MILAD</small></span></a><span>BUILT WITH CURIOSITY <span class="footer-heart">✳</span></span><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+    </div>
+    <script src="/config.js"></script><script src="/script.js"></script>
+  </body>
+</html>
