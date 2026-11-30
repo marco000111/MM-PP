@@ -18,7 +18,7 @@ Run `python -m http.server 8000` from the project root and open `http://localhos
 ## Update Marco's details
 
 - Edit phone numbers, email, portfolio destination, and social links in `config.js`.
-- `public/images/marco-character.png` is the transparent Marco character cutout used in the animated hero.
+- `public/images/marco-hero-v2.png` is the cache-busted transparent character cutout used in the animated hero.
 - Add email only when you want the email action to appear. Social cards are generated from the configured accounts.
 
 The Save Contact button downloads a vCard with Marco's name, profession, configured phones, and website. The design respects reduced-motion settings.
