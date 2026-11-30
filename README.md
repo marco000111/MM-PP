@@ -1,16 +1,24 @@
-# Marco Milad — NFC digital identity
+# Marco Milad — NFC Digital Identity
 
-A dependency-free, mobile-first contact website. It can be hosted as static files on an HTTPS host; no account or server-side code is required.
+Static, mobile-first personal site. No build command, framework, backend, or visitor login is required.
 
-## Run locally
+## Preview locally
 
-From this folder, run `python -m http.server 8000` and open `http://localhost:8000`.
+Run `python -m http.server 8000` from the project root and open `http://localhost:8000`.
 
-## Personalize
+## Deploy to Vercel
 
-- Update phone numbers, portfolio, and social profiles in [config.js](config.js).
-- Add Marco’s original character artwork at `public/images/marco-character.png` to replace the clearly marked portrait placeholder.
-- Set `email` in `config.js` when an email address is available. The email action is hidden until then.
-- Add GitHub or LinkedIn to `socials` when their profile URLs are available.
+1. Push this project folder to a GitHub repository, or install the Vercel CLI.
+2. Import the repository in Vercel, or run `vercel` in this folder.
+3. Keep the project root as the root directory and use the **Other** framework preset. No build command or output directory is needed for static deployment.
+4. After deployment, add the resulting HTTPS URL to the NFC card. Update `website` in `config.js` if you want the downloaded contact to include a custom domain URL.
 
-The Save Contact action downloads a vCard containing the configured name, profession, phone numbers, and website. The portfolio and social links open in a new tab with safe external-link attributes.
+`vercel.json` explicitly serves the project root as the static output and sets basic response headers. Assets in `public/images/*` are therefore available at `/public/images/*` on Vercel.
+
+## Update Marco's details
+
+- Edit phone numbers, email, portfolio destination, and social links in `config.js`.
+- Replace `public/images/marco-character.png` with the original character artwork to replace the local placeholder.
+- Add email only when you want the email action to appear. Social cards are generated from the configured accounts.
+
+The Save Contact button downloads a vCard with Marco's name, profession, configured phones, and website. The design respects reduced-motion settings.
